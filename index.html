@@ -1,0 +1,1068 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PARKH BOUTIQUE — Luxury Pakistani Couture &amp; Festive Wear</title>
+    <meta
+      name="description"
+      content="Where Elegance Meets Tradition | Customised Pakistani Couture &amp; Festive Wear from Lahore. Free delivery in Lahore, nationwide COD, and worldwide shipping."
+    />
+    <meta property="og:title" content="PARKH BOUTIQUE — Luxury Pakistani Couture &amp; Festive Wear" />
+    <meta
+      property="og:description"
+      content="Customised Pakistani maxis, kiran gotta, shararas, sarees, and silk grip co-ords shipped worldwide from Lahore."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3.3 CSS (Official jsDelivr CDN) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap Icons 1.11.3 (Lightweight icon font for affordances) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Custom Luxury Storefront Stylesheet (GitHub Pages relative path) -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body id="top">
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar text-center">
+      <div class="container-fluid px-3">
+        <p class="mb-0 announcement-text">
+          <span>Free Delivery in Lahore</span>
+          <span class="announcement-sep" aria-hidden="true">|</span>
+          <span>Cash on Delivery Across Pakistan</span>
+          <span class="announcement-sep d-none d-sm-inline" aria-hidden="true">|</span>
+          <span class="d-none d-sm-inline">Worldwide Shipping</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Sticky Bootstrap 5.3 Navbar -->
+    <header class="site-header sticky-top">
+      <nav class="navbar navbar-expand-lg navbar-parkh" aria-label="Primary navigation">
+        <div class="container-xxl px-3 px-lg-4 flex-lg-wrap">
+          <!-- Top Brand Row -->
+          <div class="navbar-top-row w-100 d-flex align-items-center justify-content-between">
+            <!-- Left Slot: Mobile Toggler / Desktop Balance Spacer -->
+            <div class="navbar-side-slot d-flex align-items-center">
+              <button
+                class="navbar-toggler border-0 p-2 shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#parkhNavbar"
+                aria-controls="parkhNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <i class="bi bi-list fs-4"></i>
+              </button>
+              <a
+                href="https://wa.me/923217611239?text=Assalam-o-Alaikum%20Parkh%20Boutique!"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="d-none d-lg-inline-flex align-items-center gap-2 header-contact-link"
+              >
+                <i class="bi bi-whatsapp"></i>
+                <span>+92 321 7611239</span>
+              </a>
+            </div>
+
+            <!-- Centered Serif Brand Logo (Always in normal flow — never overlaps links) -->
+            <a class="navbar-brand brand-wordmark m-0 text-center" href="#top">
+              PARKH BOUTIQUE
+            </a>
+
+            <!-- Right Slot: Search & Cart Drawer Trigger -->
+            <div class="navbar-side-slot nav-actions d-flex align-items-center justify-content-end gap-1 gap-sm-2">
+              <button
+                class="btn btn-icon"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#searchDrawerBar"
+                aria-expanded="false"
+                aria-controls="searchDrawerBar"
+                aria-label="Search collection"
+                id="searchToggleBtn"
+              >
+                <i class="bi bi-search"></i>
+              </button>
+
+              <button
+                class="btn btn-icon position-relative cart-trigger-btn"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#cartOffcanvas"
+                aria-controls="cartOffcanvas"
+                aria-label="Open shopping bag"
+                id="cartToggleBtn"
+              >
+                <i class="bi bi-bag"></i>
+                <span class="cart-count-badge badge" id="cartBadge">0</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Collapsible Navigation Links Row (Centered below brand on desktop) -->
+          <div class="collapse navbar-collapse parkh-nav-collapse w-100 justify-content-lg-center" id="parkhNavbar">
+            <ul class="navbar-nav parkh-nav-list align-items-lg-center justify-content-lg-center flex-lg-wrap">
+              <li class="nav-item">
+                <a class="nav-link" href="#collection" data-nav-filter="all">New Arrivals</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#collection" data-nav-filter="Festive Maxis">Festive Maxis</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#collection" data-nav-filter="Shararas & Formals">Shararas &amp; Formals</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#collection" data-nav-filter="Casual & Co-ords">Co-ord Sets</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#collection" data-nav-search="Mother & Daughter">Mother &amp; Daughter</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#collection" data-nav-search="Plain 3-Piece">Plain Edit</a>
+              </li>
+              <li class="nav-item d-none d-lg-block">
+                <button type="button" class="nav-link btn-reset-link" data-bs-toggle="modal" data-bs-target="#sizeGuideModal">
+                  Size Guide
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Collapsible Live Search Bar -->
+      <div class="collapse search-bar-collapse" id="searchDrawerBar">
+        <div class="container-xxl px-3 px-lg-4 py-3">
+          <form class="search-form mx-auto" id="searchForm" role="search">
+            <div class="input-group">
+              <span class="input-group-text bg-transparent border-end-0">
+                <i class="bi bi-search text-muted-parkh"></i>
+              </span>
+              <input
+                type="search"
+                class="form-control border-start-0 shadow-none"
+                id="searchInput"
+                placeholder="Search kiran gotta, sharara, saree, silk co-ord, plain edit..."
+                aria-label="Search dresses"
+              />
+              <button class="btn btn-outline-parkh" type="button" id="clearSearchBtn">Clear</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Full-Width High-Fashion Editorial Hero Section -->
+      <section class="hero-section position-relative overflow-hidden">
+        <img
+          src="./images/hero-banner.jpg"
+          alt="Model wearing ivory and champagne gold Pakistani couture maxi with kiran gotta dupatta in a Lahore courtyard"
+          class="hero-bg-image"
+          referrerpolicy="no-referrer"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container-xxl px-3 px-lg-4 position-relative hero-inner">
+          <div class="row align-items-end align-items-lg-center min-vh-hero">
+            <div class="col-12 col-md-9 col-lg-6 hero-copy">
+              <p class="hero-kicker mb-3">Lahore Atelier · Customised Couture</p>
+              <h1 class="hero-title mb-3">Festive Maxis, Kiran Gotta &amp; Luxury Pret</h1>
+              <p class="hero-subtitle mb-4">
+                Custom-Made to Your Colour &amp; Size | Free Delivery in Lahore
+              </p>
+              <div class="d-flex flex-wrap align-items-center gap-3">
+                <a href="#collection" class="btn btn-champagne px-4 py-3">Shop Collection</a>
+                <a
+                  href="https://wa.me/923217611239?text=Assalam-o-Alaikum%20Parkh%20Boutique!%20I%20would%20like%20to%20inquire%20about%20a%20custom%20order."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-hero-ghost px-4 py-3"
+                >
+                  <i class="bi bi-whatsapp me-2"></i>Consult on WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shop by Signature Category Grid -->
+      <section class="section-spacing" id="categories" aria-labelledby="categoriesHeading">
+        <div class="container-xxl px-3 px-lg-4">
+          <div class="section-header d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 mb-lg-5 pb-3">
+            <div>
+              <p class="section-kicker mb-2">Curated Silhouettes</p>
+              <h2 class="section-title mb-0" id="categoriesHeading">Shop by Signature Category</h2>
+            </div>
+            <p class="section-meta mb-0 mt-2 mt-md-0">Crafted in Lahore · Made to order</p>
+          </div>
+
+          <div class="row g-3 g-lg-4">
+            <div class="col-6 col-lg-3">
+              <button
+                type="button"
+                class="category-card w-100 text-start border-0 p-0"
+                data-category-trigger="Festive Maxis"
+              >
+                <div class="category-media">
+                  <img
+                    src="./images/kiran-gotta-maxi.jpg"
+                    alt="Floor-Length Maxis and Sarees"
+                    class="w-100 h-100 object-fit-cover"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <div class="category-scrim" aria-hidden="true"></div>
+                  <div class="category-content">
+                    <span class="category-count">3 Editions</span>
+                    <h3 class="category-title mb-1">Floor-Length Maxis &amp; Sarees</h3>
+                    <span class="category-cta">Explore <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </div>
+              </button>
+            </div>
+
+            <div class="col-6 col-lg-3">
+              <button
+                type="button"
+                class="category-card w-100 text-start border-0 p-0"
+                data-category-trigger="Shararas & Formals"
+              >
+                <div class="category-media">
+                  <img
+                    src="./images/red-sharara-dress.jpg"
+                    alt="Shararas and Fershi Shalwar"
+                    class="w-100 h-100 object-fit-cover"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <div class="category-scrim" aria-hidden="true"></div>
+                  <div class="category-content">
+                    <span class="category-count">3 Editions</span>
+                    <h3 class="category-title mb-1">Shararas &amp; Fershi Shalwar</h3>
+                    <span class="category-cta">Explore <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </div>
+              </button>
+            </div>
+
+            <div class="col-6 col-lg-3">
+              <button
+                type="button"
+                class="category-card w-100 text-start border-0 p-0"
+                data-category-trigger="Casual & Co-ords"
+              >
+                <div class="category-media">
+                  <img
+                    src="./images/silk-grip-coord.jpg"
+                    alt="Silk Grip Co-ords and Plain Edit"
+                    class="w-100 h-100 object-fit-cover"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <div class="category-scrim" aria-hidden="true"></div>
+                  <div class="category-content">
+                    <span class="category-count">2 Editions</span>
+                    <h3 class="category-title mb-1">Silk Grip Co-ords &amp; Plain Edit</h3>
+                    <span class="category-cta">Explore <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </div>
+              </button>
+            </div>
+
+            <div class="col-6 col-lg-3">
+              <button
+                type="button"
+                class="category-card w-100 text-start border-0 p-0"
+                data-search-trigger="Mother & Daughter"
+              >
+                <div class="category-media">
+                  <img
+                    src="./images/mother-daughter-festive.jpg"
+                    alt="Mother and Daughter Twinning Festive Sets"
+                    class="w-100 h-100 object-fit-cover"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                  />
+                  <div class="category-scrim" aria-hidden="true"></div>
+                  <div class="category-content">
+                    <span class="category-count">Bespoke Duo</span>
+                    <h3 class="category-title mb-1">Mother &amp; Daughter Twinning</h3>
+                    <span class="category-cta">Explore <i class="bi bi-arrow-right ms-1"></i></span>
+                  </div>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Collection Grid -->
+      <section class="section-spacing section-tinted" id="collection" aria-labelledby="collectionHeading">
+        <div class="container-xxl px-3 px-lg-4">
+          <div class="section-header d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-4 mb-lg-5 pb-3">
+            <div>
+              <p class="section-kicker mb-2">Signature Edit · 2026</p>
+              <h2 class="section-title mb-0" id="collectionHeading">Featured Collection</h2>
+            </div>
+
+            <!-- Interactive Category Filter Buttons -->
+            <div class="filter-bar d-flex flex-wrap gap-2" role="tablist" aria-label="Filter collection by category">
+              <button
+                type="button"
+                class="btn filter-btn active"
+                data-filter="all"
+                role="tab"
+                aria-selected="true"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="btn filter-btn"
+                data-filter="Festive Maxis"
+                role="tab"
+                aria-selected="false"
+              >
+                Festive Maxis
+              </button>
+              <button
+                type="button"
+                class="btn filter-btn"
+                data-filter="Shararas & Formals"
+                role="tab"
+                aria-selected="false"
+              >
+                Shararas &amp; Formals
+              </button>
+              <button
+                type="button"
+                class="btn filter-btn"
+                data-filter="Casual & Co-ords"
+                role="tab"
+                aria-selected="false"
+              >
+                Casual &amp; Co-ords
+              </button>
+            </div>
+          </div>
+
+          <!-- Active Search / Filter Status Line -->
+          <div class="d-flex justify-content-between align-items-center mb-4 d-none" id="activeQueryNotice">
+            <p class="mb-0 small text-muted-parkh" id="activeQueryText"></p>
+            <button type="button" class="btn btn-link p-0 text-decoration-none reset-filter-link" id="resetAllFiltersBtn">
+              Show all articles
+            </button>
+          </div>
+
+          <!-- Product Cards Container (Rendered dynamically via js/script.js) -->
+          <div class="row g-3 g-lg-4 row-cols-1 row-cols-sm-2 row-cols-lg-4" id="productGrid"></div>
+
+          <!-- Empty State (Shown only when search yields zero matches) -->
+          <div class="empty-state text-center py-5 d-none" id="emptySearchState">
+            <p class="font-serif fs-4 mb-2">No matching ensembles found</p>
+            <p class="text-muted-parkh mb-4">Try another search term or browse the complete Parkh Boutique edit.</p>
+            <button type="button" class="btn btn-dark-parkh px-4 py-2" id="emptyResetBtn">View All Outfits</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Atelier Promises & Customisation Strip -->
+      <section class="section-spacing" id="atelier" aria-labelledby="atelierHeading">
+        <div class="container-xxl px-3 px-lg-4">
+          <div class="atelier-panel">
+            <div class="row g-4 g-lg-5 align-items-center">
+              <div class="col-12 col-lg-5">
+                <p class="section-kicker mb-2">Where Elegance Meets Tradition</p>
+                <h2 class="section-title mb-3" id="atelierHeading">Tailored to Your Colour &amp; Measure</h2>
+                <p class="text-muted-parkh mb-4 atelier-prose">
+                  Every Parkh Boutique silhouette is finished in our Lahore studio with fine kiran gotta,
+                  hand-placed sequences, and breathable pure fabrics. Request custom shades, sleeve lengths,
+                  or mother-and-daughter pairing directly through WhatsApp.
+                </p>
+                <div class="d-flex flex-wrap gap-3 align-items-center">
+                  <button
+                    type="button"
+                    class="btn btn-dark-parkh px-4 py-2"
+                    data-bs-toggle="modal"
+                    data-bs-target="#sizeGuideModal"
+                  >
+                    View Size Guide
+                  </button>
+                  <a
+                    href="https://wa.me/923214346739?text=Assalam-o-Alaikum%20Parkh%20Boutique!%20I%20want%20to%20discuss%20a%20customised%20outfit."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-link-gold"
+                  >
+                    Direct Studio Line: +92 321 4346739
+                  </a>
+                </div>
+              </div>
+
+              <div class="col-12 col-lg-7">
+                <div class="row g-4">
+                  <div class="col-12 col-md-4">
+                    <div class="promise-item h-100">
+                      <span class="promise-index">01</span>
+                      <h3 class="promise-title">Free Lahore Delivery</h3>
+                      <p class="promise-copy mb-0">
+                        Complimentary doorstep delivery across Lahore with Cash on Delivery.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-4">
+                    <div class="promise-item h-100">
+                      <span class="promise-index">02</span>
+                      <h3 class="promise-title">Nationwide COD</h3>
+                      <p class="promise-copy mb-0">
+                        Tracked courier dispatch to Karachi, Islamabad, Rawalpindi, Faisalabad &amp; beyond.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-4">
+                    <div class="promise-item h-100">
+                      <span class="promise-index">03</span>
+                      <h3 class="promise-title">Worldwide Shipping</h3>
+                      <p class="promise-copy mb-0">
+                        International couture orders stitched to measure and shipped to UK, USA, UAE &amp; Canada.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Multi-Column Luxury Footer -->
+    <footer class="site-footer">
+      <div class="container-xxl px-3 px-lg-4">
+        <div class="row g-4 g-lg-5 pb-5 footer-main">
+          <div class="col-12 col-lg-4">
+            <a href="#top" class="footer-brand d-inline-block mb-3">PARKH BOUTIQUE</a>
+            <p class="footer-story mb-3">
+              Parkh Boutique — Setting our own trends. Customised Pakistani fashion shipped worldwide from Lahore.
+            </p>
+            <a
+              href="https://www.instagram.com/parkhboutique/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-social-link d-inline-flex align-items-center gap-2"
+            >
+              <i class="bi bi-instagram"></i>
+              <span>@parkhboutique</span>
+            </a>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-2">
+            <h3 class="footer-heading mb-3">Collections</h3>
+            <ul class="list-unstyled footer-links mb-0">
+              <li><a href="#collection" data-nav-filter="all">New Arrivals</a></li>
+              <li><a href="#collection" data-nav-filter="Festive Maxis">Festive Maxis</a></li>
+              <li><a href="#collection" data-nav-filter="Shararas & Formals">Shararas &amp; Formals</a></li>
+              <li><a href="#collection" data-nav-filter="Casual & Co-ords">Silk Grip Co-ords</a></li>
+              <li><a href="#collection" data-nav-search="Plain 3-Piece">Plain 3-Piece Edit</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg-3">
+            <h3 class="footer-heading mb-3">Customer Care</h3>
+            <ul class="list-unstyled footer-links mb-0">
+              <li>
+                <button type="button" class="btn-footer-link" data-bs-toggle="modal" data-bs-target="#sizeGuideModal">
+                  Size Guide (Inches)
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="btn-footer-link"
+                  data-bs-toggle="offcanvas"
+                  data-bs-target="#cartOffcanvas"
+                >
+                  Shopping Bag
+                </button>
+              </li>
+              <li><a href="#atelier">Custom Size &amp; Colour</a></li>
+              <li><a href="#atelier">Delivery &amp; COD Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-4 col-lg-3">
+            <h3 class="footer-heading mb-3">WhatsApp Orders</h3>
+            <ul class="list-unstyled footer-contact mb-0">
+              <li class="mb-2">
+                <a
+                  href="https://wa.me/923217611239?text=Assalam-o-Alaikum%20Parkh%20Boutique!"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-contact-link"
+                >
+                  <i class="bi bi-whatsapp me-2"></i>+92 321 7611239
+                </a>
+              </li>
+              <li class="mb-2">
+                <a
+                  href="https://wa.me/923214346739?text=Assalam-o-Alaikum%20Parkh%20Boutique!"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-contact-link"
+                >
+                  <i class="bi bi-whatsapp me-2"></i>+92 321 4346739
+                </a>
+              </li>
+              <li class="text-footer-muted mt-3">
+                <i class="bi bi-geo-alt me-2"></i>Lahore, Pakistan
+              </li>
+              <li class="text-footer-muted mt-1 small">
+                Free Delivery in Lahore · Worldwide Shipping
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 py-4">
+          <p class="mb-0 small text-footer-muted">&copy; 2026 Parkh Boutique. All rights reserved.</p>
+          <p class="mb-0 small text-footer-muted">Lahore, Pakistan · Customised Couture</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==========================================================
+         Bootstrap 5.3 Product Detail Modal
+         ========================================================== -->
+    <div
+      class="modal fade"
+      id="productModal"
+      tabindex="-1"
+      aria-labelledby="productModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-xl modal-dialog-scrollable">
+        <div class="modal-content modal-parkh">
+          <button
+            type="button"
+            class="btn-close modal-close-floating"
+            data-bs-dismiss="modal"
+            aria-label="Close product details"
+          ></button>
+
+          <div class="modal-body p-0">
+            <div class="row g-0 align-items-stretch">
+              <!-- Product Visual Column -->
+              <div class="col-12 col-lg-6 modal-media-col">
+                <div class="modal-media-frame h-100" id="modalMediaContainer"></div>
+              </div>
+
+              <!-- Contiguous Purchase Details Column -->
+              <div class="col-12 col-lg-6">
+                <div class="modal-details-pane p-4 p-lg-5">
+                  <p class="product-kicker mb-2" id="modalCategory"></p>
+                  <h2 class="modal-product-title mb-2" id="productModalTitle"></h2>
+                  <p class="modal-product-price mb-3 tabular-nums" id="modalPrice"></p>
+                  <p class="modal-product-desc mb-4" id="modalDescription"></p>
+
+                  <!-- Plain 3-Piece Interactive Colour Picker (Shown dynamically for custom colour articles) -->
+                  <div class="mb-4 d-none" id="modalColorSection">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="selector-label">Colour Shade</span>
+                      <span class="small text-muted-parkh" id="modalSelectedColorLabel">Ivory Cream</span>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2" id="modalColorSwatches"></div>
+                  </div>
+
+                  <!-- Size & Customisation Selector -->
+                  <div class="mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="selector-label">Select Size</span>
+                      <button
+                        type="button"
+                        class="btn btn-link p-0 size-guide-link"
+                        id="openSizeGuideFromProductBtn"
+                      >
+                        View Size Chart
+                      </button>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2" id="sizeSelectorGroup" role="group" aria-label="Choose size">
+                      <button type="button" class="btn size-btn" data-size="XS">XS</button>
+                      <button type="button" class="btn size-btn" data-size="S">S</button>
+                      <button type="button" class="btn size-btn active" data-size="M">M</button>
+                      <button type="button" class="btn size-btn" data-size="L">L</button>
+                      <button type="button" class="btn size-btn" data-size="XL">XL</button>
+                      <button type="button" class="btn size-btn size-btn-custom" data-size="Custom Size / Colour">
+                        Custom Size / Colour
+                      </button>
+                    </div>
+
+                    <!-- Optional Custom Measurement / Colour Note Input -->
+                    <div class="mt-3 d-none" id="customNoteWrapper">
+                      <label for="customNoteInput" class="form-label small text-muted-parkh mb-1">
+                        Custom Colour or Measurement Note (Optional)
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control form-control-parkh"
+                        id="customNoteInput"
+                        placeholder="e.g. Bottle Green shade, Maxi length 56 inches, Chest 39"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Dual Action Buttons -->
+                  <div class="d-grid gap-2 mb-4">
+                    <button type="button" class="btn btn-dark-parkh py-3" id="modalAddToCartBtn">
+                      Add to Cart
+                    </button>
+                    <a
+                      href="https://wa.me/923217611239"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-whatsapp py-3 d-flex align-items-center justify-content-center gap-2"
+                      id="modalWhatsAppBtn"
+                    >
+                      <i class="bi bi-whatsapp fs-5"></i>
+                      <span>Order on WhatsApp</span>
+                    </a>
+                  </div>
+
+                  <!-- Inline Add-to-Cart Feedback -->
+                  <div class="alert alert-parkh-success py-2 px-3 small d-none mb-4" id="modalCartFeedback" role="status">
+                    Added to your shopping bag.
+                    <button
+                      type="button"
+                      class="btn btn-link btn-sm p-0 ms-1 text-decoration-underline text-dark fw-semibold"
+                      id="feedbackOpenBagBtn"
+                    >
+                      Open Bag
+                    </button>
+                  </div>
+
+                  <!-- Fabric & Policy Bootstrap 5.3 Accordion -->
+                  <div class="accordion accordion-flush accordion-parkh" id="productInfoAccordion">
+                    <div class="accordion-item">
+                      <h3 class="accordion-header" id="accFabricHeading">
+                        <button
+                          class="accordion-button collapsed"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#accFabricBody"
+                          aria-expanded="false"
+                          aria-controls="accFabricBody"
+                        >
+                          Fabric &amp; Care Details
+                        </button>
+                      </h3>
+                      <div
+                        id="accFabricBody"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="accFabricHeading"
+                        data-bs-parent="#productInfoAccordion"
+                      >
+                        <div class="accordion-body" id="modalFabricDetails"></div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h3 class="accordion-header" id="accColorHeading">
+                        <button
+                          class="accordion-button collapsed"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#accColorBody"
+                          aria-expanded="false"
+                          aria-controls="accColorBody"
+                        >
+                          Colour Customisation Note
+                        </button>
+                      </h3>
+                      <div
+                        id="accColorBody"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="accColorHeading"
+                        data-bs-parent="#productInfoAccordion"
+                      >
+                        <div class="accordion-body">
+                          Every outfit can be customised in your preferred shade and sleeve style upon request.
+                          Minor dye variations may occur across artisanal fabric lots. Select
+                          <strong>Custom Size / Colour</strong> above or message us on WhatsApp (+92 321 7611239)
+                          with your desired colour reference.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h3 class="accordion-header" id="accDeliveryHeading">
+                        <button
+                          class="accordion-button collapsed"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#accDeliveryBody"
+                          aria-expanded="false"
+                          aria-controls="accDeliveryBody"
+                        >
+                          Delivery Policy
+                        </button>
+                      </h3>
+                      <div
+                        id="accDeliveryBody"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="accDeliveryHeading"
+                        data-bs-parent="#productInfoAccordion"
+                      >
+                        <div class="accordion-body">
+                          <ul class="mb-0 ps-3">
+                            <li class="mb-1"><strong>Lahore:</strong> Free Delivery with Cash on Delivery (2–3 working days for ready sizes).</li>
+                            <li class="mb-1"><strong>Nationwide Pakistan:</strong> Cash on Delivery via tracked courier (3–5 working days).</li>
+                            <li><strong>Worldwide Shipping:</strong> Available to UK, USA, Canada, UAE &amp; Europe with bespoke stitching.</li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================
+         Interactive Size Guide Bootstrap 5.3 Modal
+         ========================================================== -->
+    <div
+      class="modal fade"
+      id="sizeGuideModal"
+      tabindex="-1"
+      aria-labelledby="sizeGuideModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content modal-parkh">
+          <div class="modal-header border-bottom px-4 py-3">
+            <div>
+              <p class="product-kicker mb-1">Parkh Boutique Standard Fit</p>
+              <h2 class="modal-title font-serif fs-4 mb-0" id="sizeGuideModalTitle">Size Guide (Inches)</h2>
+            </div>
+            <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <div class="table-responsive">
+              <table class="table table-parkh align-middle mb-3">
+                <thead>
+                  <tr>
+                    <th scope="col">Size</th>
+                    <th scope="col" class="text-end">Shirt Length</th>
+                    <th scope="col" class="text-end">Chest</th>
+                    <th scope="col" class="text-end">Shoulder</th>
+                    <th scope="col" class="text-end">Trouser / Maxi Length</th>
+                  </tr>
+                </thead>
+                <tbody class="tabular-nums">
+                  <tr>
+                    <th scope="row">XS</th>
+                    <td class="text-end">37&Prime;</td>
+                    <td class="text-end">18&Prime;</td>
+                    <td class="text-end">13.5&Prime;</td>
+                    <td class="text-end">37&Prime; / 52&Prime;</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">S</th>
+                    <td class="text-end">38&Prime;</td>
+                    <td class="text-end">19.5&Prime;</td>
+                    <td class="text-end">14&Prime;</td>
+                    <td class="text-end">38&Prime; / 54&Prime;</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">M</th>
+                    <td class="text-end">39&Prime;</td>
+                    <td class="text-end">21&Prime;</td>
+                    <td class="text-end">14.5&Prime;</td>
+                    <td class="text-end">39&Prime; / 55&Prime;</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">L</th>
+                    <td class="text-end">40&Prime;</td>
+                    <td class="text-end">23&Prime;</td>
+                    <td class="text-end">15.5&Prime;</td>
+                    <td class="text-end">40&Prime; / 56&Prime;</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">XL</th>
+                    <td class="text-end">41&Prime;</td>
+                    <td class="text-end">24.5&Prime;</td>
+                    <td class="text-end">16&Prime;</td>
+                    <td class="text-end">41&Prime; / 57&Prime;</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="small text-muted-parkh mb-0">
+              Chest and shoulder measurements reflect flat garment width in inches. For custom lengths, flared
+              shararas, or mother-and-daughter children&rsquo;s sizing, select <strong>Custom Size / Colour</strong> or
+              share your measurements on WhatsApp at <strong>+92 321 7611239</strong>.
+            </p>
+          </div>
+          <div class="modal-footer border-top px-4 py-3">
+            <button type="button" class="btn btn-dark-parkh px-4" data-bs-dismiss="modal">Done</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================
+         Bootstrap 5.3 Offcanvas Shopping Cart Drawer
+         ========================================================== -->
+    <div
+      class="offcanvas offcanvas-end offcanvas-parkh"
+      tabindex="-1"
+      id="cartOffcanvas"
+      aria-labelledby="cartOffcanvasLabel"
+    >
+      <div class="offcanvas-header border-bottom px-4 py-3">
+        <div>
+          <h2 class="offcanvas-title font-serif fs-4 mb-0" id="cartOffcanvasLabel">Your Bag</h2>
+          <p class="small text-muted-parkh mb-0" id="cartDrawerSubtitle">0 items</p>
+        </div>
+        <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas" aria-label="Close bag"></button>
+      </div>
+
+      <div class="offcanvas-body d-flex flex-column p-0">
+        <!-- Lahore Free Shipping Notice -->
+        <div class="cart-perk-banner px-4 py-2 small">
+          <i class="bi bi-truck me-2"></i>Free Shipping automatically applied for Lahore orders!
+        </div>
+
+        <!-- Cart Items Scrollable Area -->
+        <div class="cart-items-container flex-grow-1 overflow-auto px-4 py-3" id="cartItemsList"></div>
+
+        <!-- Empty Cart View -->
+        <div class="cart-empty-view flex-grow-1 d-flex flex-column justify-content-center align-items-center text-center px-4 py-5 d-none" id="cartEmptyState">
+          <i class="bi bi-bag fs-1 text-muted-parkh mb-3"></i>
+          <p class="font-serif fs-4 mb-2">Your shopping bag is empty</p>
+          <p class="small text-muted-parkh mb-4">
+            Explore our festive maxis, shararas, sarees, and custom silk co-ord sets.
+          </p>
+          <button type="button" class="btn btn-dark-parkh px-4" data-bs-dismiss="offcanvas">
+            Explore Collection
+          </button>
+        </div>
+
+        <!-- Cart Summary Footer -->
+        <div class="cart-summary border-top px-4 py-3" id="cartFooter">
+          <div class="d-flex justify-content-between align-items-center mb-1">
+            <span class="text-muted-parkh small">Subtotal</span>
+            <span class="fw-semibold fs-5 tabular-nums" id="cartSubtotal">PKR 0</span>
+          </div>
+          <p class="small text-muted-parkh mb-3">Shipping calculated at checkout (Free for Lahore).</p>
+          <div class="d-grid gap-2">
+            <button
+              type="button"
+              class="btn btn-dark-parkh py-3"
+              id="proceedToCheckoutBtn"
+            >
+              Proceed to COD Checkout
+            </button>
+            <a
+              href="https://wa.me/923217611239"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline-whatsapp py-2 d-flex align-items-center justify-content-center gap-2"
+              id="cartWhatsAppOrderBtn"
+            >
+              <i class="bi bi-whatsapp"></i>
+              <span>Send Bag to WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================
+         Cash on Delivery (COD) Checkout Bootstrap 5.3 Modal
+         ========================================================== -->
+    <div
+      class="modal fade"
+      id="checkoutModal"
+      tabindex="-1"
+      aria-labelledby="checkoutModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+        <div class="modal-content modal-parkh">
+          <div class="modal-header border-bottom px-4 py-3">
+            <div>
+              <p class="product-kicker mb-1">Parkh Boutique Lahore</p>
+              <h2 class="modal-title font-serif fs-4 mb-0" id="checkoutModalTitle">Cash on Delivery Checkout</h2>
+            </div>
+            <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+
+          <div class="modal-body p-4">
+            <!-- Order Confirmation Alert (Hidden until form submission) -->
+            <div class="d-none" id="orderConfirmationView">
+              <div class="alert alert-parkh-success p-4 mb-4" role="alert">
+                <p class="font-serif fs-4 mb-2" id="confirmHeading">Order Confirmed!</p>
+                <p class="mb-2" id="confirmMessage"></p>
+                <p class="small mb-0 text-muted-parkh" id="confirmMeta"></p>
+              </div>
+              <div class="d-flex flex-wrap gap-2">
+                <a
+                  href="https://wa.me/923217611239"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp px-4 py-2 d-inline-flex align-items-center gap-2"
+                  id="confirmWhatsAppBtn"
+                >
+                  <i class="bi bi-whatsapp"></i>
+                  <span>Send Order Receipt on WhatsApp</span>
+                </a>
+                <button type="button" class="btn btn-outline-parkh px-4 py-2" data-bs-dismiss="modal">
+                  Continue Shopping
+                </button>
+              </div>
+            </div>
+
+            <!-- Checkout Form -->
+            <form id="checkoutForm" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="customerName" class="form-label selector-label">Full Name *</label>
+                  <input
+                    type="text"
+                    class="form-control form-control-parkh"
+                    id="customerName"
+                    placeholder="e.g. Ayesha Siddiqui"
+                    required
+                  />
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="customerPhone" class="form-label selector-label">Mobile Number (03XX-XXXXXXX) *</label>
+                  <input
+                    type="tel"
+                    class="form-control form-control-parkh"
+                    id="customerPhone"
+                    placeholder="0300-1234567"
+                    pattern="(\+?92|0)3[0-9]{2}-?[0-9]{7}"
+                    required
+                  />
+                  <div class="invalid-feedback">Enter a valid Pakistani mobile number (03XX-XXXXXXX).</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="customerCity" class="form-label selector-label">City *</label>
+                  <select class="form-select form-control-parkh" id="customerCity" required>
+                    <option value="Lahore – Free Delivery" selected>Lahore – Free Delivery</option>
+                    <option value="Karachi">Karachi</option>
+                    <option value="Islamabad">Islamabad</option>
+                    <option value="Rawalpindi">Rawalpindi</option>
+                    <option value="Faisalabad">Faisalabad</option>
+                    <option value="International">International</option>
+                  </select>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label class="form-label selector-label">Payment Method</label>
+                  <div class="payment-option-box d-flex align-items-center gap-2">
+                    <input
+                      class="form-check-input mt-0"
+                      type="radio"
+                      name="paymentMethod"
+                      id="paymentCOD"
+                      value="Cash on Delivery (COD)"
+                      checked
+                    />
+                    <label class="form-check-label small mb-0 fw-medium" for="paymentCOD">
+                      Cash on Delivery (COD) — Default
+                    </label>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label for="customerAddress" class="form-label selector-label">Complete Delivery Address *</label>
+                  <textarea
+                    class="form-control form-control-parkh"
+                    id="customerAddress"
+                    rows="2"
+                    placeholder="House / Street / Sector / Block &amp; nearby landmark"
+                    required
+                  ></textarea>
+                  <div class="invalid-feedback">Please provide your delivery address.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="orderNotes" class="form-label selector-label">Custom Size / Colour Notes (Optional)</label>
+                  <input
+                    type="text"
+                    class="form-control form-control-parkh"
+                    id="orderNotes"
+                    placeholder="Preferred delivery timing or stitching adjustments"
+                  />
+                </div>
+              </div>
+
+              <!-- Checkout Order Totals -->
+              <div class="checkout-summary-box mt-4 p-3">
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="text-muted-parkh">Items Subtotal (<span id="checkoutItemCount">0</span>)</span>
+                  <span class="tabular-nums" id="checkoutSubtotal">PKR 0</span>
+                </div>
+                <div class="d-flex justify-content-between small mb-2">
+                  <span class="text-muted-parkh">Delivery Charges</span>
+                  <span class="tabular-nums fw-medium" id="checkoutShipping">Free (Lahore)</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center border-top pt-2">
+                  <span class="fw-semibold">Payable Total</span>
+                  <span class="fw-bold fs-5 tabular-nums" id="checkoutTotal">PKR 0</span>
+                </div>
+              </div>
+
+              <div class="d-grid mt-4">
+                <button type="submit" class="btn btn-dark-parkh py-3">
+                  Confirm Cash on Delivery Order
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5.3.3 JS Bundle (Official jsDelivr CDN) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Minimal Vanilla JavaScript for Catalog, Cart, Modals & WhatsApp Orders -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
